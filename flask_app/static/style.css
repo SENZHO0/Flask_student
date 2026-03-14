@@ -1,0 +1,74 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: lightgray;
+    color: black;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    color: darkblue;
+    margin-top: 20px;
+}
+
+p {
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: green;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 70%;
+    background: white;
+    box-shadow: 0 2px 6px gray;
+}
+
+th {
+    background: navy;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+tr:nth-child(even) {
+    background: lightblue;
+}
+
+form {
+    margin: 20px auto;
+}
+
+form input, form button {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+form button {
+    background: blue;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: green;
+}

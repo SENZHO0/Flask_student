@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <title>Add Student</title>
+</head>
+<body>
+<div class="container text-center">
+    <h2>Add Student</h2>
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+    <form method="POST">
+        <input type="text" name="name" placeholder="Student Name"><br><br>
+        <input type="number" name="score" min="0" max="100" placeholder="Score"><br><br>
+        <button type="submit">Add</button>
+    </form>
+    <a href="/students">Back to Students</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+    <title>Template</title>
+</head>
+<body>
+    <h1>{{name}}</h1>
+    <p>{{name}} is the strongest human on earth</p>
+    <a href="/students">Students</a> | 
+    <a href="/about">About</a> | 
+    <a href="/add">Add Student</a>
+
+</body>
+</html>
